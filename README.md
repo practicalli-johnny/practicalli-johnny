@@ -61,10 +61,10 @@ Thanks to [Cognitect](https://www.cognitect.com/), [Nubank](https://nubank.com.b
 
 ## Personal Journal
 <!-- PRACTICALLI_JOURNAL:START -->
+- [Sleeping the end of the year away](https://practical.li/journal/2026/12/28/sleeping-the-end-of-the-year-away/)
 - [A warmer holiday season](https://practical.li/journal/2026/12/21/a-warmer-holiday-season/)
 - [Hmmm Upgrades](https://practical.li/journal/2026/12/14/hmmm-upgrades/)
 - [A decade of xmases](https://practical.li/journal/2026/12/07/a-decade-of-xmases/)
-- [Darker skies mean more time to Hack](https://practical.li/journal/2026/11/30/darker-skies-mean-more-time-to-hack/)
 <!-- PRACTICALLI_JOURNAL:END -->
 
 ---
